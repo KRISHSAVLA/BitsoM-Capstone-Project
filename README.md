@@ -12,7 +12,7 @@
 - `code/` — reproducible Part A, B and C analysis scripts.
 - `outputs/` — fingerprint, result files and CSV tables.
 - `docs/` — KPI tree, data dictionary, findings, chart specification and executive memo.
-- `agent/` — agent specification, grounding pack and Part D evidence templates.
+- `agent/` — agent specification, grounding pack, two chat runs and verification log.
 
 ## Reproduce the analysis
 

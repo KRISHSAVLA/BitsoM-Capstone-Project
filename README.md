@@ -19,10 +19,10 @@
 Use Python 3.9+ and install the packages listed in `requirements.txt`. Run every command from the repository root, in this order:
 
 ```bash
-python generate_data.py
-python code/part_a.py
-python code/part_b.py
-python code/part_c.py
+python3 generate_data.py
+python3 code/part_a.py
+python3 code/part_b.py
+python3 code/part_c.py
 ```
 
 The scripts regenerate `data/restaurants_raw.csv` and all committed output files. The generated `data/` folder is intentionally not part of the repository.

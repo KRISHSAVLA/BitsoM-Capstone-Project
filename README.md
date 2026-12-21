@@ -57,4 +57,4 @@ An AI assistant helped draft and debug the Python analysis scripts and documenta
 
 ## Part D evidence status
 
-The agent specification and grounding pack are prepared. The two required independent fresh-chat runs and the verification log must contain authentic verbatim chat replies; the templates in `agent/` are deliberately marked pending rather than presenting fabricated evidence. Complete those three files before final submission.
+The agent specification and grounding pack are prepared, and `agent/baseline_run.md` and `agent/run_1.md` contain the user-provided transcripts. `agent/verification_log.md` checks the guided reply against the project outputs and records two limitations: the baseline and guided prompts differ, and qualitative confidence labels are not calculated confidence estimates.

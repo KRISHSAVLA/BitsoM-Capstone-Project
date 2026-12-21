@@ -1,7 +1,7 @@
 # Baseline run
 
-**Assistant:** ChatGPT (free tier)  
-**Run:** Fresh chat without the agent specification or grounding pack  
+**Assistant:** ChatGPT (free tier)
+**Run:** Fresh chat without the agent specification or grounding pack
 **Date:** 21 December 2026
 
 **Exact message sent:**
